@@ -1,7 +1,7 @@
+<!-- Export the GIF below in the look you picked, commit it, then: -->
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/ed/7c/b3/ed7cb3f373c20b189d88d3bf71d0f869.jpg" width="60%" alt="Banner">
+  <img src="assets/underwater-reef.gif" alt="Underwater Reef, animated ASCII art" width="720">
 </p>
-
 <h1 align="center">Parama Widyadhana Putra Arif</h1>
 
 <p align="center">

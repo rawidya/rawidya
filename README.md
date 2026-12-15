@@ -1,6 +1,7 @@
 <!-- Export the GIF below in the look you picked, commit it, then: -->
+<!-- Export the GIF below in the look you picked, commit it, then: -->
 <p align="center">
-  <img src="underwater-reef-1920x1080.gif" alt="Underwater Reef, animated ASCII art" width="720">
+  <img src="assets/lunar-base.gif" alt="Lunar Base, animated ASCII art" width="720">
 </p>
 <h1 align="center">Parama Widyadhana Putra Arif</h1>
 
